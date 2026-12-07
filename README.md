@@ -2,6 +2,21 @@
 
 I build practical software and hardware projects across robotics, computer vision, AI, and self-hosted systems. I enjoy turning ideas into working prototypes and documenting what I learn along the way.
 
+## Featured projects
+
+### [Prompt Injection Detection](https://github.com/thebigman1244/check-uploads-for-prompt-injection)
+A Codex skill that checks uploaded files for hidden text and instructions that try to steer the assistant's response.
+
+### [Invariant OS](https://github.com/thebigman1244/invariant-os)
+**Work in progress · Alpha prototype**
+
+A Debian 13 and KDE Plasma desktop project with a custom control center.
+
+### [Browser Vault](https://github.com/thebigman1244/browser-vault)
+A private browser VM platform for Raspberry Pi with disposable sessions, layered isolation, security checks, and administrator-focused documentation.
+
+**Status:** Active and documented
+
 ## Technical skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -40,23 +55,6 @@ I build practical software and hardware projects across robotics, computer visio
 - **Languages:** Python, C, C++, JavaScript, HTML
 - **Interests:** Robotics, computer vision, AI tools, web development, and self-hosting
 - **Approach:** Build, test, improve, and document
-
-## Featured projects
-
-### [Browser Vault](https://github.com/thebigman1244/browser-vault)
-A private browser VM platform for Raspberry Pi with disposable sessions, layered isolation, security checks, and administrator-focused documentation.
-
-**Status:** Active and documented
-
-### [AI Hitting Analyzer](https://github.com/thebigman1244/ai-hitting-analyzer)
-A Flask and OpenCV prototype that estimates baseball exit velocity, launch angle, and projected distance from video.
-
-**Status:** Experimental work in progress
-
-### [Game Hub Redirector](https://github.com/thebigman1244/gamehub)
-A lightweight static redirector with rotating daily paths and hosted deployment configuration.
-
-**Status:** Work in progress
 
 ## Current focus
 
